@@ -31,8 +31,8 @@ Dokumen ini mencatat perkembangan, kendala teknis, serta keputusan perbaikan sel
 
 ---
 
-## Entri 4 — Tahap 3: Pengujian Black-Box & Finalisasi Dokumentasi
-* **Tanggal / Tahap:** 8 Desember 2026 (Tahap 3 — Hasil Akhir & Pengujian)
-* **Pekerjaan yang Dilakukan:** Menguji seluruh alur program menggunakan 14 kasus uji *Black-Box*, mencakup kondisi data kosong (`jumlahData == 0`), validasi input $\le 0$, perhitungan 4 status peringatan saldo, pencarian kata kunci dengan `strstr()`, serta pengurutan nominal naik/turun.
-* **Kendala / Keputusan:** Memastikan skenario pengujian mencakup kondisi sebelum ada data dan menggunakan minimal 5 data simulasi agar sesuai seluruh kriteria evaluasi program.
-* **Perubahan yang Dibuat:** Melengkapi seluruh dokumentasi pendukung pada direktori `docs/` (`pengujian.md`, `laporan.md`, `catatan-proses.md`, dan `penggunaan-ai.md`) serta menyusun panduan penggunaan pada `README.md`.
+## Entri 4 — Tahap 3: Pengujian Black-Box, Finalisasi Dokumentasi & Demo
+* **Tanggal / Tahap:** 8 Desember 2026 (Tahap 3 — Hasil Akhir, Pengujian & Presentasi)
+* **Pekerjaan yang Dilakukan:** Menguji seluruh alur program menggunakan 14 kasus uji *Black-Box* (mencakup kondisi data kosong `jumlahData == 0`, validasi input $\le 0$, perhitungan 4 status peringatan saldo, pencarian dengan `strstr()`, dan pengurutan nominal), melengkapi seluruh dokumentasi repositori, serta merekam video demonstrasi dan presentasi program.
+* **Kendala / Keputusan:** Memastikan durasi video demonstrasi tetap padat (maksimal 3 menit) namun mencakup seluruh poin evaluasi: penjelasan masalah, simulasi langsung minimal 5 data transaksi di terminal, tinjauan potongan kode inti (`struct`, *pointer*, *Linear Search*, *Bubble Sort*), serta satu kendala teknis yang berhasil diselesaikan.
+* **Perubahan yang Dibuat:** Menyimpan seluruh dokumentasi pada direktori `docs/` (`pengujian.md`, `laporan.md`, `catatan-proses.md`, dan `penggunaan-ai.md`), mengunggah kode sumber ke `src/main.c`, serta memperbarui `README.md` dengan panduan penggunaan dan tautan video presentasi.
